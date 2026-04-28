@@ -5,44 +5,44 @@
     "footer": {
       "type": "footer",
       "blocks": {
-        "footer-0": {
+        "shop": {
           "type": "link_list",
           "settings": {
-            "heading": "Quick Links",
+            "heading": "Shop",
+            "menu": "main-menu"
+          }
+        },
+        "help": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Help",
             "menu": "footer"
           }
         },
-        "footer-1": {
+        "about": {
           "type": "text",
           "settings": {
-            "heading": "About ModernTimez",
-            "subtext": "<p>ModernTimez Gift Shop offers unique and modern gifts for every occasion. Find the perfect present for birthdays, holidays, and special moments.<\/p>"
-          }
-        },
-        "footer-2": {
-          "type": "text",
-          "settings": {
-            "heading": "Contact Us",
-            "subtext": "<p>Have a question? We’re happy to help! Reach out to us on Facebook or use our contact form.<\/p><p><a href=\"\/pages\/contact\">Contact Us<\/a><\/p>"
+            "heading": "ModernTimez Gift Shop",
+            "subtext": "<p>Unique, modern gifts for every person and every occasion. Hand-picked with love. Beautifully wrapped. Always memorable.</p><p>🎁 Free shipping on orders over $120.<br>↩ 30-day easy returns.</p>"
           }
         }
       },
       "block_order": [
-        "footer-0",
-        "footer-1",
-        "footer-2"
+        "shop",
+        "help",
+        "about"
       ],
       "settings": {
         "color_scheme": "scheme-4",
         "newsletter_enable": true,
-        "newsletter_heading": "Stay in the loop — get deals and new arrivals first!",
+        "newsletter_heading": "Get Gift Ideas & Exclusive Deals",
         "show_social": true,
         "enable_country_selector": false,
         "enable_language_selector": false,
         "payment_enable": true,
         "show_policy": true,
         "margin_top": 48,
-        "padding_top": 36,
+        "padding_top": 48,
         "padding_bottom": 36
       }
     }

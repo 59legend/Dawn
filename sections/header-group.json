@@ -5,18 +5,38 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement-bar-0": {
+        "announcement-1": {
           "type": "announcement",
           "settings": {
-            "text": "🎁 Welcome to ModernTimez Gift Shop — Unique Gifts for Every Occasion!",
+            "text": "🎁 Free Shipping on Orders Over $120 — Shop Now",
             "text_alignment": "center",
             "color_scheme": "scheme-3",
             "link": "/collections/all"
           }
+        },
+        "announcement-2": {
+          "type": "announcement",
+          "settings": {
+            "text": "✨ Beautiful Gift Wrapping Available at Checkout",
+            "text_alignment": "center",
+            "color_scheme": "scheme-3",
+            "link": "/pages/gift-wrapping"
+          }
+        },
+        "announcement-3": {
+          "type": "announcement",
+          "settings": {
+            "text": "💬 Need Help Finding the Perfect Gift? Contact Us — It's Free",
+            "text_alignment": "center",
+            "color_scheme": "scheme-3",
+            "link": "/pages/contact"
+          }
         }
       },
       "block_order": [
-        "announcement-bar-0"
+        "announcement-1",
+        "announcement-2",
+        "announcement-3"
       ]
     },
     "header": {

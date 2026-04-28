@@ -7,11 +7,11 @@
           "type": "slide",
           "settings": {
             "heading": "The Perfect Gift Awaits",
-            "subheading": "Unique gifts for every occasion, delivered with care",
+            "subheading": "Modern, unique gifts for every person and every occasion",
             "button_label": "Shop All Gifts",
             "button_link": "shopify://collections/all",
-            "secondary_button_label": "",
-            "secondary_button_link": "",
+            "secondary_button_label": "Free Shipping Over $120",
+            "secondary_button_link": "shopify://pages/shipping",
             "box_align": "middle-center",
             "show_text_box": true,
             "text_alignment": "center",
@@ -22,9 +22,9 @@
         "slide-2": {
           "type": "slide",
           "settings": {
-            "heading": "New Arrivals",
-            "subheading": "Discover our latest and most popular gifts",
-            "button_label": "See New Arrivals",
+            "heading": "New Arrivals Just Landed",
+            "subheading": "Fresh, contemporary gifts that stand out from the ordinary",
+            "button_label": "See What's New",
             "button_link": "shopify://collections/all",
             "secondary_button_label": "",
             "secondary_button_link": "",
@@ -38,12 +38,12 @@
         "slide-3": {
           "type": "slide",
           "settings": {
-            "heading": "Gift Ideas for Everyone",
-            "subheading": "Birthdays, holidays, and everything in between",
-            "button_label": "Browse Gifts",
+            "heading": "Gift Wrapping Included",
+            "subheading": "Every order can be beautifully wrapped and shipped directly to your recipient",
+            "button_label": "Shop Gift Ideas",
             "button_link": "shopify://collections/all",
-            "secondary_button_label": "",
-            "secondary_button_link": "",
+            "secondary_button_label": "How It Works",
+            "secondary_button_link": "shopify://pages/gift-wrapping",
             "box_align": "middle-center",
             "show_text_box": true,
             "text_alignment": "center",
@@ -52,11 +52,7 @@
           }
         }
       },
-      "block_order": [
-        "slide-1",
-        "slide-2",
-        "slide-3"
-      ],
+      "block_order": ["slide-1", "slide-2", "slide-3"],
       "settings": {
         "layout": "full_bleed",
         "slide_height": "large",
@@ -64,47 +60,43 @@
         "auto_rotate": true,
         "change_slides_speed": 5,
         "show_text_below": false,
-        "accessibility_info": "ModernTimez Gift Shop Slideshow"
+        "accessibility_info": "ModernTimez Gift Shop — Featured Gifts Slideshow"
       }
     },
-    "trust_badges": {
+    "trust-badges": {
       "type": "multicolumn",
       "blocks": {
         "badge-1": {
           "type": "column",
           "settings": {
-            "title": "Unique Gifts",
-            "text": "<p>Hand-picked modern gifts you won't find anywhere else. Something special for every personality.<\/p>",
-            "link_label": "Shop Now",
-            "link": "shopify://collections/all"
+            "title": "Free Shipping Over $120",
+            "text": "<p>Spend $120 or more and shipping is on us. Applied automatically — no promo code needed.</p>",
+            "link_label": "Shipping Info",
+            "link": "shopify://pages/shipping"
           }
         },
         "badge-2": {
           "type": "column",
           "settings": {
-            "title": "Fast Shipping",
-            "text": "<p>Quick and reliable delivery so your gift arrives on time, every time.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "Beautiful Gift Wrapping",
+            "text": "<p>Add premium gift wrapping at checkout. We'll handle the presentation so you don't have to.</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/gift-wrapping"
           }
         },
         "badge-3": {
           "type": "column",
           "settings": {
-            "title": "Easy Returns",
-            "text": "<p>Not the right fit? We make returns simple so you can shop with confidence.<\/p>",
-            "link_label": "",
-            "link": ""
+            "title": "30-Day Easy Returns",
+            "text": "<p>Not the right fit? We make returns simple with free prepaid return labels. No stress, no fuss.</p>",
+            "link_label": "Return Policy",
+            "link": "shopify://pages/returns"
           }
         }
       },
-      "block_order": [
-        "badge-1",
-        "badge-2",
-        "badge-3"
-      ],
+      "block_order": ["badge-1", "badge-2", "badge-3"],
       "settings": {
-        "title": "Why Shop with Us?",
+        "title": "",
         "heading_size": "h2",
         "image_width": "third",
         "image_ratio": "adapt",
@@ -116,11 +108,11 @@
         "swipe_on_mobile": false,
         "color_scheme": "scheme-2",
         "columns_mobile": "1",
-        "padding_top": 48,
-        "padding_bottom": 48
+        "padding_top": 40,
+        "padding_bottom": 40
       }
     },
-    "featured_collection": {
+    "featured-collection": {
       "type": "featured-collection",
       "settings": {
         "title": "Featured Gifts",
@@ -137,55 +129,140 @@
         "show_vendor": true,
         "show_rating": true,
         "columns_mobile": "2",
-        "padding_top": 36,
+        "padding_top": 48,
         "padding_bottom": 36
       }
     },
-    "collection_list": {
+    "shop-by-occasion": {
       "type": "collection-list",
       "blocks": {
-        "collection-0": {
+        "occasion-1": {
           "type": "featured_collection",
           "settings": {
             "collection": ""
           }
         },
-        "collection-1": {
+        "occasion-2": {
           "type": "featured_collection",
           "settings": {
             "collection": ""
           }
         },
-        "collection-2": {
+        "occasion-3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "occasion-4": {
           "type": "featured_collection",
           "settings": {
             "collection": ""
           }
         }
       },
-      "block_order": [
-        "collection-0",
-        "collection-1",
-        "collection-2"
-      ],
+      "block_order": ["occasion-1", "occasion-2", "occasion-3", "occasion-4"],
       "settings": {
-        "title": "Shop by Category",
+        "title": "Shop by Occasion",
         "heading_size": "h2",
         "image_ratio": "square",
-        "columns_desktop": 3,
-        "color_scheme": "scheme-1",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-2",
         "show_view_all": false,
         "swipe_on_mobile": true,
+        "columns_mobile": "2",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "testimonials": {
+      "type": "multicolumn",
+      "blocks": {
+        "review-1": {
+          "type": "column",
+          "settings": {
+            "title": "⭐⭐⭐⭐⭐ — Sarah M.",
+            "text": "<p>\"I ordered a birthday gift and was blown away by how beautifully it was wrapped. My friend said it was the best present she received all year. Will definitely shop here again!\"</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "review-2": {
+          "type": "column",
+          "settings": {
+            "title": "⭐⭐⭐⭐⭐ — James T.",
+            "text": "<p>\"Finally found a gift shop with genuinely unique items. Everything is so modern and well-made. The shipping was fast and the gift wrapping was stunning. Highly recommend.\"</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "review-3": {
+          "type": "column",
+          "settings": {
+            "title": "⭐⭐⭐⭐⭐ — Linda K.",
+            "text": "<p>\"I had no idea what to get my husband for our anniversary, so I messaged ModernTimez for advice. They replied within hours with the perfect suggestion. Outstanding service!\"</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["review-1", "review-2", "review-3"],
+      "settings": {
+        "title": "What Our Customers Say",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "swipe_on_mobile": true,
+        "color_scheme": "scheme-1",
         "columns_mobile": "1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "gift-guide-cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Not Sure What to Get?",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our team loves helping people find the perfect gift. Tell us about the person, the occasion, and your budget — and we'll do the rest. Completely free, always personal.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Ask for Gift Advice",
+            "button_link": "shopify://pages/contact"
+          }
+        }
+      },
+      "block_order": ["heading", "text", "button"],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     }
   },
   "order": [
     "slideshow",
-    "trust_badges",
-    "featured_collection",
-    "collection_list"
+    "trust-badges",
+    "featured-collection",
+    "shop-by-occasion",
+    "testimonials",
+    "gift-guide-cta"
   ]
 }
