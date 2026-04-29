@@ -15,6 +15,7 @@
             "box_align": "middle-center",
             "show_text_box": true,
             "text_alignment": "center",
+            "text_alignment_mobile": "center",
             "image_overlay_opacity": 30,
             "color_scheme": "scheme-3"
           }
@@ -31,6 +32,7 @@
             "box_align": "middle-center",
             "show_text_box": true,
             "text_alignment": "center",
+            "text_alignment_mobile": "center",
             "image_overlay_opacity": 30,
             "color_scheme": "scheme-3"
           }
@@ -47,6 +49,7 @@
             "box_align": "middle-center",
             "show_text_box": true,
             "text_alignment": "center",
+            "text_alignment_mobile": "center",
             "image_overlay_opacity": 30,
             "color_scheme": "scheme-3"
           }
@@ -59,7 +62,7 @@
         "slider_visual": "dots",
         "auto_rotate": true,
         "change_slides_speed": 5,
-        "show_text_below": false,
+        "show_text_below": true,
         "accessibility_info": "ModernTimez Gift Shop — Featured Gifts Slideshow"
       }
     },
